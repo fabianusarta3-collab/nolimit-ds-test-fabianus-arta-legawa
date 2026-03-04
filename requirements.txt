@@ -1,0 +1,9 @@
+datasets
+transformers
+sentence-transformers
+faiss-cpu
+xgboost
+scikit-learn
+numpy
+pandas
+matplotlib

@@ -1,0 +1,21 @@
+comment,sentiment,category,rating
+Gitu aja,neutral,,3
+"Oke sih, tapi masih ada room for improvement.",neutral,,3
+Ga worth it,negative,negation,1
+Mantap jiwa... mantap bikin jiwa kecewa!,negative,,1
+Budget mahasiswa lumayan,neutral,contextual,3
+"Barang bagus, harga bersahabat. Highly recommended!",positive,,5
+Half satisfied lah.,neutral,,3
+"Oke oke aja, nothing special.",neutral,,3
+Memuaskan! Produk sesuai harapan dan tahan lama.,positive,,4
+"Biasa aja sih, tidak istimewa tapi juga tidak mengecewakan.",neutral,,3
+Wonderful! Wonderfully awful!,negative,,2
+Mantap sih tokonya,positive,,5
+"Packaging terrible, kecewa",negative,short_vague,1
+Recommended! Recommended untuk dihindari!,negative,,1
+Material very top,positive,aspect_based,5
+Ya sudah lah,neutral,,3
+Keren emang barangnya,positive,,5
+"Cacat sungguh, zonk",negative,aspect_based,2
+Half satisfied lah.,neutral,,3
+"Gimana ya sih, ga sesuai foto",negative,,2
